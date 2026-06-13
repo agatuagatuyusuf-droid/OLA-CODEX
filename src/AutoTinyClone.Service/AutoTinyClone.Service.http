@@ -1,0 +1,32 @@
+@AutoTinyClone.Service_HostAddress = http://localhost:5142
+@AutoTinyClone.Service_Token = replace-with-configured-service-token
+
+GET {{AutoTinyClone.Service_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{AutoTinyClone.Service_HostAddress}}/components
+Accept: application/json
+X-AutoTinyClone-Token: {{AutoTinyClone.Service_Token}}
+
+###
+
+GET {{AutoTinyClone.Service_HostAddress}}/capabilities
+Accept: application/json
+X-AutoTinyClone-Token: {{AutoTinyClone.Service_Token}}
+
+###
+
+POST {{AutoTinyClone.Service_HostAddress}}/flows/preview
+Accept: application/json
+Content-Type: application/json
+X-AutoTinyClone-Token: {{AutoTinyClone.Service_Token}}
+
+{
+  "flow": {
+    "name": "sample",
+    "steps": ["inspect-window"]
+  },
+  "scope": "desktop"
+}

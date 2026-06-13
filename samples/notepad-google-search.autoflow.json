@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "packageId": "notepad-google-search-acceptance",
+  "metadata": {
+    "name": "记事本与 Google 搜索真实验收",
+    "version": "1.0.0",
+    "description": "打开记事本输入 123456，打开 Google 搜索 123446，并把第一段真实结果写回记事本。"
+  },
+  "nodes": [
+    {
+      "nodeId": "flow",
+      "kind": "flow",
+      "name": "记事本与 Google 搜索真实验收",
+      "steps": [
+        {
+          "stepId": "open-notepad",
+          "name": "打开记事本",
+          "action": {
+            "className": "AutoTinyClone.Components.Process",
+            "componentVersion": "1.0.0",
+            "parameters": { "fileName": "notepad.exe" },
+            "component": "process"
+          }
+        },
+        {
+          "stepId": "input-123456",
+          "name": "后台输入 123456",
+          "action": {
+            "className": "AutoTinyClone.Components.KeyboardInput",
+            "componentVersion": "1.0.0",
+            "parameters": { "text": "123456", "backgroundInputRequired": true },
+            "component": "keyboard-input"
+          }
+        },
+        {
+          "stepId": "google-search",
+          "name": "打开 Google 搜索 123446",
+          "action": {
+            "className": "AutoTinyClone.Components.Browser",
+            "componentVersion": "1.0.0",
+            "parameters": { "url": "https://www.google.com/search?q=123446", "action": "open" },
+            "component": "browser"
+          }
+        }
+      ]
+    }
+  ],
+  "executionProfile": { "entrypointNodeId": "flow" }
+}

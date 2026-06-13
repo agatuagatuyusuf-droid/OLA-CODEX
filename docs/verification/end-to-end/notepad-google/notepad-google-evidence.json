@@ -1,0 +1,13 @@
+{
+  "StartedAt": "2026-06-10T14:53:53.2086001+08:00",
+  "FinishedAt": "2026-06-10T14:54:08.8088917+08:00",
+  "SearchQuery": "123446",
+  "NotepadInitialText": "",
+  "FirstGoogleResult": "",
+  "NotepadFinalText": "",
+  "CursorUnchanged": false,
+  "ForegroundUnchanged": true,
+  "Passed": false,
+  "Message": "\u7B49\u5F85 Notepad \u4E3B\u7A97\u53E3\u8D85\u65F6\u3002",
+  "Error": "System.TimeoutException: \u7B49\u5F85 Notepad \u4E3B\u7A97\u53E3\u8D85\u65F6\u3002\r\n   at AutoTinyClone.EndToEndAcceptance.Program.WaitForMainWindow(Process process) in D:\\AutoTinyClone\\src\\AutoTinyClone.EndToEndAcceptance\\Program.cs:line 133\r\n   at AutoTinyClone.EndToEndAcceptance.Program.Main(String[] args) in D:\\AutoTinyClone\\src\\AutoTinyClone.EndToEndAcceptance\\Program.cs:line 28"
+}

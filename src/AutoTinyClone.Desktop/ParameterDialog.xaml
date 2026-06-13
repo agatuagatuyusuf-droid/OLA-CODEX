@@ -1,0 +1,126 @@
+<Window x:Class="AutoTinyClone.Desktop.ParameterDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:AutoTinyClone.Desktop.ViewModels"
+        Title="参数编辑"
+        Width="620"
+        Height="520"
+        MinWidth="520"
+        MinHeight="420"
+        WindowStartupLocation="CenterOwner"
+        ShowActivated="False"
+        Background="White"
+        FontFamily="Microsoft YaHei UI"
+        FontSize="12">
+    <Grid Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Text="{Binding ParameterInspector.SelectedComponentName}" FontSize="16" FontWeight="SemiBold" />
+            <TextBlock Text="所有参数会写入当前流程步骤；缺少合法运行环境时仍可配置和保存。" Foreground="#666666" Margin="0,4,0,10" />
+        </StackPanel>
+        <ListBox Grid.Row="1" ItemsSource="{Binding ParameterInspector.Fields}" BorderBrush="#BEBEBE">
+            <ListBox.ItemTemplate>
+                <DataTemplate DataType="{x:Type vm:ParameterFieldViewModel}">
+                    <Grid Margin="8,5">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="150" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="80" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="{Binding DisplayName}" FontWeight="SemiBold" />
+                            <TextBlock Text="{Binding Description}" Foreground="#777777" TextWrapping="Wrap" FontSize="10" />
+                        </StackPanel>
+                        <Grid Grid.Column="1" Margin="8,0">
+                            <TextBox Text="{Binding DraftValue, UpdateSourceTrigger=PropertyChanged}"
+                                     AutomationProperties.Name="{Binding DisplayName}"
+                                     AutomationProperties.AutomationId="{Binding Name}">
+                                <TextBox.Style>
+                                    <Style TargetType="TextBox">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding UsesSingleLineText}" Value="False">
+                                                <Setter Property="Visibility" Value="Collapsed" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBox.Style>
+                            </TextBox>
+                            <ComboBox ItemsSource="{Binding Options}"
+                                      SelectedItem="{Binding DraftValue, UpdateSourceTrigger=PropertyChanged}"
+                                      AutomationProperties.Name="{Binding DisplayName}"
+                                      AutomationProperties.AutomationId="{Binding Name}">
+                                <ComboBox.Style>
+                                    <Style TargetType="ComboBox">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding UsesSelect}" Value="False">
+                                                <Setter Property="Visibility" Value="Collapsed" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </ComboBox.Style>
+                            </ComboBox>
+                            <CheckBox Content="启用"
+                                      IsChecked="{Binding BooleanValue, UpdateSourceTrigger=PropertyChanged}"
+                                      VerticalAlignment="Center"
+                                      AutomationProperties.Name="{Binding DisplayName}"
+                                      AutomationProperties.AutomationId="{Binding Name}">
+                                <CheckBox.Style>
+                                    <Style TargetType="CheckBox">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding UsesBoolean}" Value="False">
+                                                <Setter Property="Visibility" Value="Collapsed" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </CheckBox.Style>
+                            </CheckBox>
+                            <TextBox Text="{Binding DraftValue, UpdateSourceTrigger=PropertyChanged}"
+                                     AcceptsReturn="True"
+                                     TextWrapping="Wrap"
+                                     VerticalScrollBarVisibility="Auto"
+                                     AutomationProperties.Name="{Binding DisplayName}"
+                                     AutomationProperties.AutomationId="{Binding Name}">
+                                <TextBox.Style>
+                                    <Style TargetType="TextBox">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding UsesMultilineEditor}" Value="False">
+                                                <Setter Property="Visibility" Value="Collapsed" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBox.Style>
+                            </TextBox>
+                        </Grid>
+                        <Button Grid.Column="2"
+                                Content="{Binding PickerButtonText}"
+                                Tag="{Binding}"
+                                Click="Picker_Click">
+                            <Button.Style>
+                                <Style TargetType="Button">
+                                    <Setter Property="Visibility" Value="Visible" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding UsesPickerButton}" Value="False">
+                                            <Setter Property="Visibility" Value="Collapsed" />
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Button.Style>
+                        </Button>
+                    </Grid>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="应用" AutomationProperties.Name="应用参数" AutomationProperties.AutomationId="ApplyParameterButton" Width="72" Margin="0,0,8,0" Click="Apply_Click" />
+            <Button Content="关闭" Width="72" Click="Close_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

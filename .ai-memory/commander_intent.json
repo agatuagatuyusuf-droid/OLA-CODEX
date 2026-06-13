@@ -1,0 +1,7 @@
+{
+  "project": "AutoTinyClone",
+  "date": "2026-06-10",
+  "intent": "Replicate the real Auto Tiny visible workbench and interaction paths using automated reference screenshots and background UIA, while preserving legal native OLA integration and real automation building.",
+  "current_status": "目标未达成。当前 Clone 主界面与真实 Auto Tiny 明显不一致；2026-06-10 基线全量测试有 1 个后台 UIA 前台窗口保持断言失败；旧最终验收结论已失效。",
+  "obsidian_status_note": "Projects/AutoTinyClone/AutoTinyClone 自动截图视觉验收终局计划.md"
+}

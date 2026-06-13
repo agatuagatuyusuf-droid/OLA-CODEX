@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "packageId": "sample-minimal",
+  "metadata": {
+    "name": "Minimal Sample",
+    "version": "0.1.0",
+    "description": "Small package for Desktop open, parameter preview, and Service-backed plan preview.",
+    "createdAt": "2026-06-08T00:00:00Z"
+  },
+  "nodes": [
+    {
+      "nodeId": "root",
+      "kind": "folder",
+      "name": "Samples"
+    },
+    {
+      "nodeId": "flow-hello",
+      "parentNodeId": "root",
+      "kind": "flow",
+      "name": "Minimal Sample Flow",
+      "steps": [
+        {
+          "stepId": "step-log",
+          "name": "Write preview log",
+          "action": {
+            "className": "AutoTinyClone.Actions.Log",
+            "componentVersion": "1.0.0",
+            "parameters": {
+              "message": "Hello from AutoTinyClone",
+              "retryDelaySeconds": 1.5,
+              "maxAttempts": 2
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "executionProfile": {
+    "entrypointNodeId": "flow-hello",
+    "environment": {
+      "scope": "desktop.workbench"
+    }
+  },
+  "runs": []
+}

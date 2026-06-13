@@ -1,0 +1,81 @@
+{
+  "Metrics": {
+    "GlobalSsim": 0.18163205575517852,
+    "SignificantPixelDifferenceRatio": 0.18155885337392186,
+    "MeanAbsoluteChannelDifference": 15.33226069676983,
+    "DifferentPixelCount": 143141,
+    "TotalPixelCount": 788400
+  },
+  "AutoTiny": {
+    "Regions": {
+      "\u5DE6\u4FA7\u9879\u76EE\u533A": {
+        "GlobalSsim": 0.2797314007274056,
+        "SignificantPixelDifferenceRatio": 0.0785063163939133,
+        "MeanAbsoluteChannelDifference": 7.696264794079179,
+        "DifferentPixelCount": 13125,
+        "TotalPixelCount": 167184
+      },
+      "\u4E2D\u95F4\u6D41\u7A0B\u533A": {
+        "GlobalSsim": 0.18418424252710908,
+        "SignificantPixelDifferenceRatio": 0.17541879335165556,
+        "MeanAbsoluteChannelDifference": 13.3787934970699,
+        "DifferentPixelCount": 64338,
+        "TotalPixelCount": 366768
+      },
+      "\u7AD6\u5411\u6A21\u5F0F\u680F": {
+        "GlobalSsim": 0.20488529369580297,
+        "SignificantPixelDifferenceRatio": 0.21794532627865962,
+        "MeanAbsoluteChannelDifference": 18.075249853027632,
+        "DifferentPixelCount": 4943,
+        "TotalPixelCount": 22680
+      },
+      "\u53F3\u4FA7\u6A21\u5757\u5E93": {
+        "GlobalSsim": 0.0799482584202876,
+        "SignificantPixelDifferenceRatio": 0.2974135523155131,
+        "MeanAbsoluteChannelDifference": 25.048090888777164,
+        "DifferentPixelCount": 42592,
+        "TotalPixelCount": 143208
+      },
+      "\u9876\u90E8\u5DE5\u5177\u680F": {
+        "GlobalSsim": 0.23275390086180034,
+        "SignificantPixelDifferenceRatio": 0.22620207927225472,
+        "MeanAbsoluteChannelDifference": 23.249658869395713,
+        "DifferentPixelCount": 13925,
+        "TotalPixelCount": 61560
+      },
+      "\u5E95\u90E8\u72B6\u6001\u680F": {
+        "GlobalSsim": 0.2543791716264787,
+        "SignificantPixelDifferenceRatio": 0.15622222222222223,
+        "MeanAbsoluteChannelDifference": 17.261703703703702,
+        "DifferentPixelCount": 4218,
+        "TotalPixelCount": 27000
+      }
+    },
+    "BoundaryOffsets": {
+      "\u5DE6\u680F\u8FB9\u754C": 4,
+      "\u6D41\u7A0B\u533A\u8FB9\u754C": 0,
+      "\u6A21\u5F0F\u680F\u8FB9\u754C": 5,
+      "\u72B6\u6001\u680F\u8FB9\u754C": 3
+    },
+    "MaximumBoundaryOffset": 5,
+    "MainSeparatorOverlap": 0.25
+  },
+  "Passed": false,
+  "Failures": [
+    "\u5168\u5C40 SSIM 0.1816 \u4F4E\u4E8E 0.9700\u3002",
+    "\u663E\u8457\u50CF\u7D20\u5DEE\u5F02 18.16% \u8D85\u8FC7 5.00%\u3002",
+    "\u5DE6\u4FA7\u9879\u76EE\u533A SSIM 0.2797 \u4F4E\u4E8E 0.9700\u3002",
+    "\u4E2D\u95F4\u6D41\u7A0B\u533A SSIM 0.1842 \u4F4E\u4E8E 0.9700\u3002",
+    "\u7AD6\u5411\u6A21\u5F0F\u680F SSIM 0.2049 \u4F4E\u4E8E 0.9700\u3002",
+    "\u53F3\u4FA7\u6A21\u5757\u5E93 SSIM 0.0799 \u4F4E\u4E8E 0.9700\u3002",
+    "\u9876\u90E8\u5DE5\u5177\u680F SSIM 0.2328 \u4F4E\u4E8E 0.9700\u3002",
+    "\u5E95\u90E8\u72B6\u6001\u680F SSIM 0.2544 \u4F4E\u4E8E 0.9700\u3002",
+    "\u4E3B\u5206\u9694\u7EBF\u6700\u5927\u504F\u79FB 5px \u8D85\u8FC7 2px\u3002",
+    "\u4E3B\u5206\u9694\u7EBF\u91CD\u5408\u7387 25.00% \u4F4E\u4E8E 99%\u3002"
+  ],
+  "interaction": {
+    "ForegroundBefore": 8194826,
+    "ForegroundAfter": 592188,
+    "ForegroundUnchanged": false
+  }
+}

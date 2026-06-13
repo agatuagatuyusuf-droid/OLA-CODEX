@@ -1,0 +1,19 @@
+{
+  "Metrics": {
+    "GlobalSsim": 0.1838630051852325,
+    "SignificantPixelDifferenceRatio": 0.18159944190766109,
+    "MeanAbsoluteChannelDifference": 15.272306781667512,
+    "DifferentPixelCount": 143173,
+    "TotalPixelCount": 788400
+  },
+  "Passed": false,
+  "Failures": [
+    "\u5168\u5C40 SSIM 0.1839 \u4F4E\u4E8E 0.9700\u3002",
+    "\u663E\u8457\u50CF\u7D20\u5DEE\u5F02 18.16% \u8D85\u8FC7 5.00%\u3002"
+  ],
+  "interaction": {
+    "ForegroundBefore": 5049878,
+    "ForegroundAfter": 592188,
+    "ForegroundUnchanged": false
+  }
+}

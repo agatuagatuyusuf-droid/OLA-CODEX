@@ -1,0 +1,13 @@
+{
+  "StartedAt": "2026-06-10T14:54:49.0935313+08:00",
+  "FinishedAt": "2026-06-10T14:54:51.3517422+08:00",
+  "SearchQuery": "123446",
+  "NotepadInitialText": "123456",
+  "FirstGoogleResult": "",
+  "NotepadFinalText": "",
+  "CursorUnchanged": true,
+  "ForegroundUnchanged": true,
+  "Passed": false,
+  "Message": "Google \u5DF2\u6253\u5F00\uFF0C\u4F46\u641C\u7D22\u9875\u672A\u8FD4\u56DE\u53EF\u89E3\u6790\u7684\u7B2C\u4E00\u6BB5\u7ED3\u679C\uFF1B\u672A\u4F2A\u9020\u5185\u5BB9\u3002",
+  "Error": "System.InvalidOperationException: Google \u5DF2\u6253\u5F00\uFF0C\u4F46\u641C\u7D22\u9875\u672A\u8FD4\u56DE\u53EF\u89E3\u6790\u7684\u7B2C\u4E00\u6BB5\u7ED3\u679C\uFF1B\u672A\u4F2A\u9020\u5185\u5BB9\u3002\r\n   at AutoTinyClone.EndToEndAcceptance.Program.FetchFirstGoogleResultAsync(String query) in D:\\AutoTinyClone\\src\\AutoTinyClone.EndToEndAcceptance\\Program.cs:line 193\r\n   at AutoTinyClone.EndToEndAcceptance.Program.Main(String[] args) in D:\\AutoTinyClone\\src\\AutoTinyClone.EndToEndAcceptance\\Program.cs:line 36"
+}

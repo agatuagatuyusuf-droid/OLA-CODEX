@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AutoTinyClone.Core\AutoTinyClone.Core.csproj" />
+    <ProjectReference Include="..\AutoTinyClone.Components\AutoTinyClone.Components.csproj" />
+    <ProjectReference Include="..\AutoTinyClone.Persistence\AutoTinyClone.Persistence.csproj" />
+    <ProjectReference Include="..\AutoTinyClone.Service\AutoTinyClone.Service.csproj" />
+    <ProjectReference Include="..\AutoTinyClone.Knowledge\AutoTinyClone.Knowledge.csproj" />
+    <ProjectReference Include="..\AutoTinyClone.Audit\AutoTinyClone.Audit.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+</Project>
